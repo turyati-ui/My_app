@@ -1,0 +1,6 @@
+{
+  "name": "Kalkulator Taksasi Kendaraan",
+  "description": "Aplikasi untuk menghitung estimasi nilai taksasi kendaraan berdasarkan harga baru, umur, kondisi, dan kelengkapan surat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
